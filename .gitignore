@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+.env
+downloads/
+*.mp4
+*.mp3
+*.webm
+*.zip
+.DS_Store

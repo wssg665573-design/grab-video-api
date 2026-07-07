@@ -1,0 +1,18 @@
+﻿services:
+  - type: web
+    name: video-grabber-api
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: "python download_api.py"
+    envVars:
+      - key: VG_DOWNLOAD_DIR
+        value: /var/data/downloads
+      - key: VG_ALLOWED_ORIGINS
+        value: "https://grab-video-249.pages.dev,https://grab.video"
+      - key: PYTHON_VERSION
+        value: 3.12.0
+    disk:
+      name: downloads
+      mountPath: /var/data
+      sizeGB: 1
